@@ -1,0 +1,2 @@
+1|admin|Quản trị viên|0900000001|Admin|2026-01-01|1
+2|employee|Nhân viên bán hàng|0900000002|Cashier|2026-01-02|1

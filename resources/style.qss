@@ -1,0 +1,142 @@
+QWidget {
+    font-family: "Segoe UI", "Arial";
+    font-size: 14px;
+    background-color: #F6F7FB;
+    color: #263238;
+}
+
+QLabel#titleLabel {
+    font-size: 24px;
+    font-weight: 800;
+    color: #1F2937;
+}
+
+QLabel#sectionTitle {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1F2937;
+}
+
+QLineEdit, QComboBox {
+    min-height: 36px;
+    font-size: 14px;
+    padding: 5px 9px;
+    border: 1px solid #B8C1CC;
+    border-radius: 8px;
+    background-color: white;
+}
+
+QLineEdit:focus, QComboBox:focus {
+    border: 2px solid #2F80ED;
+}
+
+QSpinBox {
+    min-height: 36px;
+    font-size: 14px;
+}
+
+QPushButton {
+    min-width: 120px;
+    min-height: 38px;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 7px 16px;
+    border: none;
+    border-radius: 10px;
+    background-color: #2F80ED;
+    color: white;
+}
+
+QPushButton:hover {
+    background-color: #1C6DD0;
+}
+
+QPushButton:disabled {
+    background-color: #9EA7B3;
+    color: #EEF1F4;
+}
+
+QPushButton#dangerButton {
+    background-color: #EB5757;
+}
+
+QPushButton#dangerButton:hover {
+    background-color: #D64545;
+}
+
+QPushButton#successButton {
+    background-color: #27AE60;
+}
+
+QPushButton#successButton:hover {
+    background-color: #1F914F;
+}
+
+QPushButton#secondaryButton {
+    background-color: #6B7280;
+}
+
+QGroupBox {
+    font-size: 15px;
+    font-weight: 700;
+    border: 1px solid #D2D7DF;
+    border-radius: 12px;
+    margin-top: 14px;
+    padding: 12px;
+    background-color: #FFFFFF;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 14px;
+    padding: 0 6px;
+}
+
+QTableWidget {
+    background-color: white;
+    alternate-background-color: #F3F6FA;
+    gridline-color: #D7DDE5;
+    selection-background-color: #D6E9FF;
+    selection-color: #1F2937;
+    font-size: 14px;
+    border: 1px solid #D2D7DF;
+    border-radius: 8px;
+}
+
+QHeaderView::section {
+    background-color: #E9EEF5;
+    font-weight: 800;
+    font-size: 14px;
+    padding: 7px;
+    border: 1px solid #D2D7DF;
+}
+
+/* v2.6.0: highlight row được chọn rõ hơn để dễ thấy bàn/món hiện tại. */
+QTableWidget::item:selected {
+    background-color: #7DB7FF;
+    color: #0F172A;
+    font-weight: 700;
+}
+
+QTableWidget::item:focus {
+    border: 2px solid #1D4ED8;
+}
+
+QTabWidget::pane {
+    border: 1px solid #D2D7DF;
+    border-radius: 8px;
+    background: #FFFFFF;
+}
+
+QTabBar::tab {
+    min-width: 95px;
+    min-height: 34px;
+    padding: 6px 12px;
+    font-size: 14px;
+}
+
+QTabBar::tab:selected {
+    background: #FFFFFF;
+    color: #0F172A;
+    font-weight: 700;
+}
